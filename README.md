@@ -252,3 +252,7 @@ Bu proje eğitim amaçlıdır. Yeni senaryolar veya yapılandırma örnekleri ek
 
 ## 📝 Lisans
 Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
